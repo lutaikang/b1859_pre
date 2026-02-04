@@ -1,0 +1,14 @@
+# 操作系统生成的垃圾文件
+.DS_Store
+
+# 编辑器/IDE 的配置文件夹
+.idea/
+.vscode/
+
+# 语言相关的缓存和依赖（根据你的语言选择）
+# Python
+__pycache__/
+*.pyc
+venv/
+
+other/
